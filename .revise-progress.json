@@ -235,7 +235,19 @@
     "/jual/sedia-besi-murah-di-desa-sentul/",
     "/jual/sedia-besi-murah-di-desa-sukahati-kecamatan-citeureup/",
     "/jual/sedia-besi-murah-di-desa-sumur-batu/",
-    "/jual/sedia-besi-murah-di-desa-tajur-kecamatan-citeureup/"
+    "/jual/sedia-besi-murah-di-desa-tajur-kecamatan-citeureup/",
+    "/jual/sedia-besi-murah-di-desa-gunung-sari-kecamatan-citeureup/",
+    "/jual/sedia-besi-murah-di-desa-karang-asem-timur-kecamatan-citeureup/",
+    "/jual/sedia-besi-murah-di-desa-sentul-kecamatan-babakan-madang/",
+    "/jual/sedia-besi-murah-di-desa-tarikolot-kecamatan-citeureup/",
+    "/jual/sedia-besi-murah-di-gunung-pancar/",
+    "/jual/sedia-besi-murah-di-kecamatan-cibinong/",
+    "/jual/sedia-besi-murah-di-kelurahan-ciriung-kecamatan-cibinong/",
+    "/jual/sedia-besi-murah-di-kelurahan-ciriung/",
+    "/jual/sedia-besi-murah-di-kelurahan-karadenan/",
+    "/jual/sedia-besi-murah-di-kelurahan-nanggewer-mekar-kecamatan-cibinong/",
+    "/jual/sedia-besi-murah-di-kelurahan-pabuaran/",
+    "/jual/sedia-besi-murah-di-kelurahan-pondok-rajeg-kecamatan-cibinong/"
   ],
   "failed": {
     "/jual/harga-besi-dan-baja-di-cadas-ngampar/": 1,
@@ -402,12 +414,16 @@
     "/jual/sedia-besi-murah-di-desa-citaringgul-kecamatan-babakan-madang/": 1,
     "/jual/sedia-besi-murah-di-desa-citeureup-kecamatan-citeureup/": 1,
     "/jual/sedia-besi-murah-di-desa-citeureup/": 1,
-    "/jual/sedia-besi-murah-di-desa-gunung-geulis-kecamatan-sukaraja/": 1,
+    "/jual/sedia-besi-murah-di-desa-gunung-geulis-kecamatan-sukaraja/": 2,
     "/jual/sedia-besi-murah-di-desa-gunung-sari-kecamatan-citeureup/": 1,
     "/jual/sedia-besi-murah-di-desa-karang-asem-timur-kecamatan-citeureup/": 1,
-    "/jual/sedia-besi-murah-di-desa-karang-tengah-kecamatan-babakan-madang/": 1,
-    "/jual/sedia-besi-murah-di-desa-puspasari-kecamatan-citeureup/": 1,
+    "/jual/sedia-besi-murah-di-desa-karang-tengah-kecamatan-babakan-madang/": 2,
+    "/jual/sedia-besi-murah-di-desa-puspasari-kecamatan-citeureup/": 2,
     "/jual/sedia-besi-murah-di-desa-sentul-kecamatan-babakan-madang/": 1,
-    "/jual/sedia-besi-murah-di-desa-sukatani/": 1
+    "/jual/sedia-besi-murah-di-desa-sukatani/": 2,
+    "/jual/sedia-besi-murah-di-gunung-geulis/": 1,
+    "/jual/sedia-besi-murah-di-kecamatan-sukaraja/": 1,
+    "/jual/sedia-besi-murah-di-kelurahan-karang-asem-barat-kecamatan-citeureup/": 1,
+    "/jual/sedia-besi-murah-di-kelurahan-karang-asem-barat/": 1
   }
 }
