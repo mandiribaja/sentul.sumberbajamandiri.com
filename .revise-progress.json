@@ -256,7 +256,17 @@
     "/jual/sedia-besi-murah-di-sentul-bogor/",
     "/jual/sedia-hollow-wiremesh-bondek-di-desa-cijujung/",
     "/jual/sedia-hollow-wiremesh-bondek-di-desa-cilebut-barat-kecamatan-sukaraja/",
-    "/jual/sedia-hollow-wiremesh-bondek-di-desa-cipambuan-kecamatan-babakan-madang/"
+    "/jual/sedia-hollow-wiremesh-bondek-di-desa-cipambuan-kecamatan-babakan-madang/",
+    "/jual/sedia-besi-murah-di-nanggewer/",
+    "/jual/sedia-hollow-wiremesh-bondek-di-cijayanti/",
+    "/jual/sedia-hollow-wiremesh-bondek-di-cipambuan/",
+    "/jual/sedia-hollow-wiremesh-bondek-di-desa-cibanon-kecamatan-sukaraja/",
+    "/jual/sedia-hollow-wiremesh-bondek-di-desa-kadumanggu-kecamatan-babakan-madang/",
+    "/jual/sedia-hollow-wiremesh-bondek-di-desa-puspasari-kecamatan-citeureup/",
+    "/jual/sedia-hollow-wiremesh-bondek-di-desa-puspasari/",
+    "/jual/sedia-hollow-wiremesh-bondek-di-desa-sukatani-kecamatan-sukaraja/",
+    "/jual/sedia-hollow-wiremesh-bondek-di-desa-tajur-kecamatan-citeureup/",
+    "/jual/sedia-hollow-wiremesh-bondek-di-desa-tajur/"
   ],
   "failed": {
     "/jual/harga-besi-dan-baja-di-cadas-ngampar/": 1,
@@ -434,15 +444,19 @@
     "/jual/sedia-besi-murah-di-kecamatan-sukaraja/": 2,
     "/jual/sedia-besi-murah-di-kelurahan-karang-asem-barat-kecamatan-citeureup/": 1,
     "/jual/sedia-besi-murah-di-kelurahan-karang-asem-barat/": 1,
-    "/jual/sedia-besi-murah-di-kelurahan-puspanegara-kecamatan-citeureup/": 1,
-    "/jual/sedia-besi-murah-di-kelurahan-tengah/": 1,
-    "/jual/sedia-besi-murah-di-nagrak/": 1,
+    "/jual/sedia-besi-murah-di-kelurahan-puspanegara-kecamatan-citeureup/": 2,
+    "/jual/sedia-besi-murah-di-kelurahan-tengah/": 2,
+    "/jual/sedia-besi-murah-di-nagrak/": 2,
     "/jual/sedia-besi-murah-di-nanggewer/": 1,
-    "/jual/sedia-besi-murah-di-pabuaran/": 1,
-    "/jual/sedia-besi-murah-di-sukatani/": 1,
+    "/jual/sedia-besi-murah-di-pabuaran/": 2,
+    "/jual/sedia-besi-murah-di-sukatani/": 2,
     "/jual/sedia-hollow-wiremesh-bondek-di-cijayanti/": 1,
     "/jual/sedia-hollow-wiremesh-bondek-di-cipambuan/": 1,
     "/jual/sedia-hollow-wiremesh-bondek-di-desa-cibanon-kecamatan-sukaraja/": 1,
-    "/jual/sedia-hollow-wiremesh-bondek-di-desa-cipambuan/": 1
+    "/jual/sedia-hollow-wiremesh-bondek-di-desa-cipambuan/": 2,
+    "/jual/sedia-hollow-wiremesh-bondek-di-desa-gunung-sari-kecamatan-citeureup/": 1,
+    "/jual/sedia-hollow-wiremesh-bondek-di-desa-nagrak-kecamatan-sukaraja/": 1,
+    "/jual/sedia-hollow-wiremesh-bondek-di-desa-nagrak/": 1,
+    "/jual/sedia-hollow-wiremesh-bondek-di-desa-sumur-batu/": 1
   }
 }
