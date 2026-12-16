@@ -1,7 +1,7 @@
 ---
 title: "Sedia Besi dan Baja di Cadas Ngampar"
 date: "2025-05-23"
-lastmod: "2026-11-08"
+lastmod: "2026-12-16"
 categories: ["jual"]
 type: "product"
 description: "Sedia Besi dan Baja dijual di Cadas Ngampar Terdekat. Jika Anda sedang mencari solusi konstruksi yang tahan lama dan andal, Sedia Besi dan Baja adalah pilihan yang tepat. Baik untuk..."
@@ -22,7 +22,7 @@ Dalam bidang konstruksi, **Sedia Besi dan Baja** dimanfaatkan untuk tulangan bet
 
 ## Detail dan Alternatif Produk
 
-Berikut merupakan beberapa jenis besi dan baja yang umum ditemukan di pasaran:
+Berikut merupakan beberapa jenis besi dan baja yang umum ditemukan di pasaran: [Harga besi dan baja terbaru](/jual/harga-besi-dan-baja-di-pabuaran-mekar/) dapat menjadi pertimbangan penting saat memilih material konstruksi.
 
 | Jenis/Ukuran        | Spesifikasi                      | Kegunaan                          |
 |---------------------|----------------------------------|-----------------------------------|

@@ -1,7 +1,7 @@
 ---
 title: "Sedia Besi dan Baja di Karang Asem Barat"
 date: "2024-06-30"
-lastmod: "2026-11-08"
+lastmod: "2026-12-16"
 categories: ["jual"]
 type: "product"
 description: "Sedia Besi dan Baja dijual di Karang Asem Barat Terdekat. Apabila Anda sedang mencari solusi konstruksi yang tahan lama dan andal, Sedia Besi dan Baja adalah opsi yang tepat. Baik untuk..."
@@ -22,7 +22,7 @@ Di bidang konstruksi, **Sedia Besi dan Baja** sering dipakai dalam pembuatan tul
 
 ## Spesifikasi dan Pilihan Produk
 
-Berikut adalah beberapa jenis besi dan baja yang umum ditemukan di pasaran:
+Berikut adalah beberapa jenis besi dan baja yang umum ditemukan di pasaran, dan untuk mengetahui [harga besi dan baja di Sentul Bogor](/jual/harga-besi-dan-baja-di-sentul-bogor/) Anda bisa langsung menghubungi kami.
 
 | Jenis/Ukuran        | Spesifikasi                      | Kegunaan                          |
 |---------------------|----------------------------------|-----------------------------------|
