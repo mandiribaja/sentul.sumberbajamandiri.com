@@ -559,7 +559,22 @@
     "/toko/pusat-besi-terdekat-di-tajur/",
     "/toko/pusat-besi-terdekat-di-tengah/",
     "/toko/pusat-grosir-besi-dan-baja-di-cikeas/",
-    "/toko/pusat-grosir-besi-dan-baja-di-cilebut-timur/"
+    "/toko/pusat-grosir-besi-dan-baja-di-cilebut-timur/",
+    "/toko/pusat-besi-terdekat-di-gunung-sari/",
+    "/toko/pusat-besi-terdekat-di-kelurahan-pakansari/",
+    "/toko/pusat-besi-terdekat-di-tarikolot/",
+    "/toko/pusat-grosir-besi-dan-baja-di-desa-cijujung-kecamatan-sukaraja/",
+    "/toko/pusat-grosir-besi-dan-baja-di-desa-gunung-sari-kecamatan-citeureup/",
+    "/toko/pusat-grosir-besi-dan-baja-di-desa-hambalang-kecamatan-citeureup/",
+    "/toko/pusat-grosir-besi-dan-baja-di-desa-kadumanggu/",
+    "/toko/pusat-grosir-besi-dan-baja-di-desa-karang-tengah/",
+    "/toko/pusat-grosir-besi-dan-baja-di-desa-leuwinutug-kecamatan-citeureup/",
+    "/toko/pusat-grosir-besi-dan-baja-di-desa-pasir-mukti-kecamatan-citeureup/",
+    "/toko/pusat-grosir-besi-dan-baja-di-desa-pasirlaja-kecamatan-sukaraja/",
+    "/toko/pusat-grosir-besi-dan-baja-di-desa-sanja/",
+    "/toko/pusat-grosir-besi-dan-baja-di-desa-sukaraja/",
+    "/toko/pusat-grosir-besi-dan-baja-di-desa-tajur-kecamatan-citeureup/",
+    "/toko/pusat-grosir-besi-dan-baja-di-kadumanggu/"
   ],
   "failed": {
     "/jual/harga-besi-dan-baja-di-cadas-ngampar/": 1,
@@ -789,6 +804,11 @@
     "/toko/pusat-besi-murah-di-kelurahan-cirimekar-kecamatan-cibinong/": 1,
     "/toko/pusat-besi-terdekat-di-gunung-sari/": 1,
     "/toko/pusat-besi-terdekat-di-kelurahan-pakansari/": 1,
-    "/toko/pusat-besi-terdekat-di-tarikolot/": 1
+    "/toko/pusat-besi-terdekat-di-tarikolot/": 1,
+    "/toko/pusat-grosir-besi-dan-baja-di-citeureup/": 1,
+    "/toko/pusat-grosir-besi-dan-baja-di-gunung-geulis/": 1,
+    "/toko/pusat-grosir-besi-dan-baja-di-karang-tengah-sentul/": 1,
+    "/toko/pusat-grosir-besi-dan-baja-di-kelurahan-tengah/": 1,
+    "/toko/pusat-grosir-besi-dan-baja-di-pondok-rajeg/": 1
   }
 }
