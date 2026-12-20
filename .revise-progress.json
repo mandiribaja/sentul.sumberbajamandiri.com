@@ -574,7 +574,24 @@
     "/toko/pusat-grosir-besi-dan-baja-di-desa-sanja/",
     "/toko/pusat-grosir-besi-dan-baja-di-desa-sukaraja/",
     "/toko/pusat-grosir-besi-dan-baja-di-desa-tajur-kecamatan-citeureup/",
-    "/toko/pusat-grosir-besi-dan-baja-di-kadumanggu/"
+    "/toko/pusat-grosir-besi-dan-baja-di-kadumanggu/",
+    "/toko/pusat-grosir-besi-dan-baja-di-citeureup/",
+    "/toko/pusat-grosir-besi-dan-baja-di-gunung-geulis/",
+    "/toko/pusat-grosir-besi-dan-baja-di-pondok-rajeg/",
+    "/toko/pusat-grosir-besi-dan-baja-di-sentul-selatan/",
+    "/toko/pusat-grosir-besi-dan-baja-di-sukahati-cibinong/",
+    "/toko/pusat-grosir-besi-dan-baja-di-sukahati/",
+    "/toko/pusat-grosir-besi-dan-baja-di-tarikolot/",
+    "/toko/pusat-grosir-besi-dan-baja-di-tengah/",
+    "/toko/toko-besi-dan-baja-di-cadas-ngampar/",
+    "/toko/toko-besi-dan-baja-di-ciriung/",
+    "/toko/toko-besi-dan-baja-di-citaringgul/",
+    "/toko/toko-besi-dan-baja-di-desa-babakan-madang-kecamatan-babakan-madang/",
+    "/toko/toko-besi-dan-baja-di-desa-cadas-ngampar/",
+    "/toko/toko-besi-dan-baja-di-desa-citaringgul/",
+    "/toko/toko-besi-dan-baja-di-desa-citeureup-kecamatan-citeureup/",
+    "/toko/toko-besi-dan-baja-di-desa-hambalang-kecamatan-citeureup/",
+    "/toko/toko-besi-dan-baja-di-desa-karang-tengah-kecamatan-babakan-madang/"
   ],
   "failed": {
     "/jual/harga-besi-dan-baja-di-cadas-ngampar/": 1,
@@ -807,8 +824,9 @@
     "/toko/pusat-besi-terdekat-di-tarikolot/": 1,
     "/toko/pusat-grosir-besi-dan-baja-di-citeureup/": 1,
     "/toko/pusat-grosir-besi-dan-baja-di-gunung-geulis/": 1,
-    "/toko/pusat-grosir-besi-dan-baja-di-karang-tengah-sentul/": 1,
-    "/toko/pusat-grosir-besi-dan-baja-di-kelurahan-tengah/": 1,
-    "/toko/pusat-grosir-besi-dan-baja-di-pondok-rajeg/": 1
+    "/toko/pusat-grosir-besi-dan-baja-di-karang-tengah-sentul/": 2,
+    "/toko/pusat-grosir-besi-dan-baja-di-kelurahan-tengah/": 2,
+    "/toko/pusat-grosir-besi-dan-baja-di-pondok-rajeg/": 1,
+    "/toko/toko-besi-dan-baja-di-desa-leuwinutug-kecamatan-citeureup/": 1
   }
 }
