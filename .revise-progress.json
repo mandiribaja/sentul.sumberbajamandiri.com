@@ -659,7 +659,21 @@
     "/toko/toko-besi-terdekat-di-nagrak/",
     "/toko/toko-besi-terdekat-di-sanja/",
     "/toko/toko-besi-terdekat-di-sukatani/",
-    "/toko/toko-grosir-besi-dan-baja-di-desa-babakan-madang-kecamatan-babakan-madang/"
+    "/toko/toko-grosir-besi-dan-baja-di-desa-babakan-madang-kecamatan-babakan-madang/",
+    "/toko/toko-besi-terdekat-di-kelurahan-pakansari/",
+    "/toko/toko-grosir-besi-dan-baja-di-desa-cibanon-kecamatan-sukaraja/",
+    "/toko/toko-grosir-besi-dan-baja-di-desa-cijujung/",
+    "/toko/toko-grosir-besi-dan-baja-di-desa-cikeas/",
+    "/toko/toko-grosir-besi-dan-baja-di-desa-gunung-sari-kecamatan-citeureup/",
+    "/toko/toko-grosir-besi-dan-baja-di-desa-kadumanggu/",
+    "/toko/toko-grosir-besi-dan-baja-di-desa-karang-tengah/",
+    "/toko/toko-grosir-besi-dan-baja-di-desa-pasirjambu-kecamatan-sukaraja/",
+    "/toko/toko-grosir-besi-dan-baja-di-desa-pasirlaja-kecamatan-sukaraja/",
+    "/toko/toko-grosir-besi-dan-baja-di-gunung-geulis/",
+    "/toko/toko-grosir-besi-dan-baja-di-karadenan/",
+    "/toko/toko-grosir-besi-dan-baja-di-karang-asem-timur/",
+    "/toko/toko-grosir-besi-dan-baja-di-kecamatan-cibinong/",
+    "/toko/toko-grosir-besi-dan-baja-di-kecamatan-sukamakmur/"
   ],
   "failed": {
     "/jual/harga-besi-dan-baja-di-cadas-ngampar/": 1,
@@ -905,8 +919,12 @@
     "/toko/toko-besi-terdekat-di-cibinong/": 1,
     "/toko/toko-besi-terdekat-di-desa-gunung-geulis-kecamatan-sukaraja/": 1,
     "/toko/toko-besi-terdekat-di-desa-puspasari/": 1,
-    "/toko/toko-besi-terdekat-di-kelurahan-pabuaran-mekar-kecamatan-cibinong/": 1,
+    "/toko/toko-besi-terdekat-di-kelurahan-pabuaran-mekar-kecamatan-cibinong/": 2,
     "/toko/toko-besi-terdekat-di-kelurahan-pakansari/": 1,
-    "/toko/toko-grosir-besi-dan-baja-di-cibanon/": 1
+    "/toko/toko-grosir-besi-dan-baja-di-cibanon/": 2,
+    "/toko/toko-grosir-besi-dan-baja-di-desa-cipambuan-kecamatan-babakan-madang/": 1,
+    "/toko/toko-grosir-besi-dan-baja-di-desa-nagrak-kecamatan-sukaraja/": 1,
+    "/toko/toko-grosir-besi-dan-baja-di-desa-sentul-kecamatan-babakan-madang/": 1,
+    "/toko/toko-grosir-besi-dan-baja-di-desa-tarikolot-kecamatan-citeureup/": 1
   }
 }
